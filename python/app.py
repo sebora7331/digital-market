@@ -14,6 +14,12 @@ app = Flask(
 def index():
     return render_template("index.html")
 
+@app.route("/catalog")
+def catalog():
+    import json
+    data = (BASE_DIR / "python" / "products.json").read_text(encoding="utf-8")
+    return render_template("catalog.html", products=json.loads(data))
+
 @app.route("/img/<path:filename>")
 def images(filename):
     return send_from_directory(BASE_DIR / "img", filename)

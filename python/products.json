@@ -1,0 +1,14 @@
+[
+  {"category":"games","name":"Ключ активации игры","price":1290,"image":"products/activation","description":"Стандартное издание для ПК. Активация по цифровому ключу."},
+  {"category":"software","name":"Офисный пакет","price":2490,"image":"products/license","description":"Редактор документов, таблиц и презентаций. Лицензия на один ПК."},
+  {"category":"subscriptions","name":"Игровая подписка","price":790,"image":"products/membership","description":"Доступ к библиотеке игр на 30 дней для одного аккаунта."},
+  {"category":"other","name":"Игровой баланс","price":990,"image":"products/balance","description":"Разовый код пополнения игрового кошелька."},
+  {"category":"games","name":"Коллекция инди-игр","price":690,"image":"categories/gaming","description":"Три независимые игры для ПК в одном наборе."},
+  {"category":"software","name":"Графический редактор","price":1590,"image":"categories/software","description":"Инструменты для ретуши и создания иллюстраций. Лицензия на год."},
+  {"category":"subscriptions","name":"Музыка Премиум","price":299,"image":"categories/subscriptions","description":"Музыка без рекламы и офлайн-прослушивание на 30 дней."},
+  {"category":"other","name":"Подарочная карта","price":1500,"image":"categories/digital-goods","description":"Электронный сертификат номиналом 1 500 ₽ для подарка другу."},
+  {"category":"games","name":"Дополнение к игре","price":490,"image":"products/activation","description":"Новые уровни и задания для ПК. Требуется основная игра."},
+  {"category":"software","name":"Защита компьютера","price":1190,"image":"products/license","description":"Антивирусная защита для одного устройства на 12 месяцев."},
+  {"category":"subscriptions","name":"Онлайн-кинотеатр","price":449,"image":"products/membership","description":"Доступ к фильмам и сериалам на 30 дней."},
+  {"category":"other","name":"Набор цифровых подарков","price":850,"image":"categories/digital-goods","description":"Комплект аватаров, фонов и стикеров для игрового профиля."}
+]

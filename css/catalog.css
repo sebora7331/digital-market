@@ -1,0 +1,73 @@
+.shop { background: radial-gradient(ellipse at 74% 0, #46168a30, transparent 520px), var(--bg); }
+.shop [hidden] { display: none; }
+.shop-nav, .shop-controls, .shop-filters, .shop-meta, .offer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.shop-nav { height: 100%; font-size: 14px; font-weight: 700; }
+.shop-nav > a:last-child:hover, .shop h1 span, .shop-label, .offer small, #reset { color: var(--purple-light); }
+.shop main { padding: 52px 0 70px; }
+.shop-label { font-weight: 800; font-size: 12px; letter-spacing: .2em; }
+.shop h1 { margin: 8px 0 30px; font-size: clamp(32px, 5vw, 58px); line-height: 1.15; letter-spacing: -.05em; }
+.shop input, .shop select, .shop button {
+  border-radius: 14px;
+  color: var(--text);
+  font: 600 14px Manrope, sans-serif;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: 0 18px;
+  height: 50px;
+  color-scheme: dark;
+}
+.shop button, .shop select { cursor: pointer; }
+.shop input:focus, .shop select:focus, .shop button:focus-visible { outline: 2px solid var(--purple-light); }
+.shop-search { position: relative; flex: 1; min-width: 0; }
+.shop-search svg { position: absolute; width: 20px; top: 15px; left: 16px; stroke: var(--muted); fill: none; stroke-width: 2; }
+.shop input { width: 100%; padding-left: 46px; }
+.shop input::placeholder { color: var(--muted); }
+.shop select { min-width: 212px; }
+.shop-filters { flex-wrap: wrap; justify-content: flex-start; margin: 20px 0; gap: 9px; }
+.shop-filters button { height: auto; padding: 10px 16px; border-radius: 24px; font-size: 13px; }
+.shop-filters button:hover { border-color: var(--purple-light); }
+.shop-filters [aria-pressed=true], .offer-bottom a {
+  background: linear-gradient(115deg,#924eff,#6b32de);
+  color: white;
+  box-shadow: 0 5px 22px #792be02b;
+}
+.shop-meta { color: var(--muted); min-height: 34px; font-size: 14px; margin-bottom: 14px; }
+#reset { background: transparent; padding: 0; border: 0; height: auto; }
+#results { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 18px; }
+.offer { display: flex; flex-direction: column; border: 1px solid var(--line); background: var(--panel); border-radius: 20px; overflow: hidden; }
+.offer:hover, .offer:focus-within { border-color: #9c68ee88; }
+.offer-img { height: 184px; background: radial-gradient(ellipse at center,#56329b88,transparent 74%),#110d20; }
+.offer[data-category=software] .offer-img { background: radial-gradient(ellipse,#26498b,#101126 77%); }
+.offer[data-category=subscriptions] .offer-img { background: radial-gradient(ellipse,#5e256c,#1b0e26 77%); }
+.offer-img img { width: 100%; height: 100%; object-fit: contain; padding: 14px; }
+@media (prefers-reduced-motion:no-preference) {
+  .offer-img img { transition: transform .24s; }
+  .offer:hover img { transform: scale(1.055); }
+}
+.offer-body { display: flex; flex-direction: column; padding: 18px; flex: 1; }
+.offer small { font-size: 11px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+.offer h2 { font-size: 18px; margin: 6px 0 8px; line-height: 1.32; letter-spacing: -.025em; }
+.offer p { color: var(--muted); font-size: 13px; margin-bottom: 20px; line-height: 1.55; }
+.offer-bottom { margin-top: auto; flex-wrap: wrap; gap: 6px; }
+.offer-bottom strong { font-size: 18px; }
+.offer-bottom a { border-radius: 20px; font-weight: 800; padding: 9px 14px; font-size: 12px; }
+.offer-bottom a:hover { filter: brightness(1.16); }
+#empty { padding: 56px 10px; text-align: center; }
+.shop footer { flex-wrap: wrap; border-top: 1px solid var(--line); padding: 26px 0; color: var(--muted); }
+@media(max-width:1100px) { #results { grid-template-columns: repeat(3,minmax(0,1fr)); } }
+@media(max-width:850px) { #results { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media(max-width:620px) {
+  .shop .container { width: calc(100% - 32px); }
+  .shop main { padding: 30px 0 44px; }
+  .shop-controls { flex-direction: column; align-items: stretch; }
+  .shop-filters button { font-size: 12px; padding: 10px 12px; }
+  .shop .brand { font-size: 16px; gap: 6px; }
+  .shop-nav, #reset, .shop-meta { font-size: 12px; }
+  .shop input { font-size: 13px; }
+  #results { grid-template-columns: 1fr; }
+}
