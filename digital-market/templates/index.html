@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Digital Market — площадка цифровых товаров: игровые ключи, подписки и программное обеспечение с мгновенной выдачей.">
+  <title>Digital Market — игровые ключи, подписки и ПО в одном месте</title>
+
+  <link rel="canonical" href="https://digitalmarket.example/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%238a4dff'/%3E%3Ctext x='16' y='23' font-family='Arial,sans-serif' font-size='19' font-weight='bold' fill='white' text-anchor='middle'%3ED%3C/text%3E%3C/svg%3E">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Digital Market">
+  <meta property="og:title" content="Digital Market — цифровые товары в одном месте">
+  <meta property="og:description" content="Игровые ключи, подписки и программное обеспечение. Быстро, удобно и выгодно.">
+  <meta property="og:url" content="https://digitalmarket.example/">
+  <meta property="og:image" content="https://digitalmarket.example/img/hero-gaming.webp">
+  <meta property="og:locale" content="ru_RU">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Digital Market — цифровые товары в одном месте">
+  <meta name="twitter:description" content="Игровые ключи, подписки и программное обеспечение. Быстро, удобно и выгодно.">
+  <meta name="twitter:image" content="https://digitalmarket.example/img/hero-gaming.webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Digital Market",
+    "url": "https://digitalmarket.example/",
+    "description": "Площадка цифровых товаров: игровые ключи, подписки и программное обеспечение."
+  }
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+<header class="header">
+  <div class="container header-inner">
+    <a class="brand" href="#home" aria-label="Digital Market — главная">
+      <span class="brand-mark">D</span><span>Digital <b>Market</b></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="navigation">
+      <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <nav class="navigation" id="navigation" aria-label="Основная навигация">
+      <a href="#home">Главная</a><a href="#catalog">Категории</a><a href="#about">О нас</a>
+      <a href="#benefits">Преимущества</a><a href="#contacts">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <a class="login-link is-disabled" href="#contacts" aria-disabled="true" tabindex="-1" title="Вход появится в следующей версии">Войти <span class="soon">скоро</span></a>
+      <a class="cart" href="#catalog" aria-label="Корзина, товаров: 0">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <span class="cart-badge" data-count="0" hidden>0</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="home">
+  <div class="hero-glow"></div>
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="eyebrow-dot"></span> МАРКЕТПЛЕЙС ЦИФРОВЫХ ТОВАРОВ</p>
+      <h1>Игровые ключи, подписки и софт <span>в одном месте</span></h1>
+      <p class="hero-text">Цифровые товары и сервисы в одном удобном каталоге: быстро, удобно и выгодно.</p>
+      <div class="hero-buttons">
+        <a class="button button-primary" href="#catalog">Смотреть каталог <span>↗</span></a>
+        <a class="button button-ghost" href="#about">О платформе</a>
+      </div>
+      <ul class="hero-stats">
+        <li><strong>10 000+</strong><span>товаров в каталоге</span></li>
+        <li><strong>24/7</strong><span>поддержка</span></li>
+        <li><strong>≈1 мин</strong><span>мгновенная выдача</span></li>
+      </ul>
+      <div class="hero-note"><span>✦</span> Всё необходимое для цифрового мира</div>
+    </div>
+    <div class="hero-art">
+      <img src="/img/hero-gaming.webp" alt="Игровой контроллер и цифровые платформы" width="900" height="600" fetchpriority="high" decoding="async">
+      <div class="art-caption"><span class="pulse"></span> DIGITAL GOODS. INSTANT ACCESS.</div>
+    </div>
+  </div>
+</section>
+
+<section class="section about-section reveal" id="about">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">О ПРОЕКТЕ</p><h2>Цифровые покупки <span>без лишних сложностей</span></h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-copy">
+        <p>Digital Market — концепция современной онлайн-площадки, объединяющей цифровые товары и сервисы в одном удобном каталоге.</p>
+        <p>Здесь пользователи смогут находить игровые ключи, подписки и программное обеспечение, сравнивать предложения и выбирать подходящие продукты.</p>
+        <a class="text-link" href="#catalog">Перейти к категориям <span>→</span></a>
+      </div>
+      <div class="about-image">
+        <img src="/img/workspace.webp" alt="Рабочее место с компьютером и игровой периферией" width="800" height="540" loading="lazy" decoding="async">
+        <div class="image-label"><span>✦</span> Технологии для каждого дня</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section catalog-section reveal" id="catalog">
+  <div class="container">
+    <div class="section-heading section-heading-row">
+      <div><p class="eyebrow">КАТЕГОРИИ</p><h2>Выбери свою <span>категорию</span></h2></div>
+      <p class="section-description">Навигация по типам цифровых товаров на одной площадке.</p>
+    </div>
+    <div class="category-grid">
+      <a class="category-card category-games" href="#products"><span class="category-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="6" y1="12" x2="10" y2="12"/><line x1="8" y1="10" x2="8" y2="14"/><line x1="15" y1="13" x2="15.01" y2="13"/><line x1="18" y1="11" x2="18.01" y2="11"/><rect x="2" y="6" width="20" height="12" rx="6"/></svg></span><span class="category-count">01 / GAMES</span><h3>Игровые ключи</h3><p>Игры, дополнения и внутриигровой контент</p><span class="card-arrow">↗</span></a>
+      <a class="category-card category-software" href="#products"><span class="category-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></span><span class="category-count">02 / SOFTWARE</span><h3>Программное обеспечение</h3><p>Лицензии и полезные приложения</p><span class="card-arrow">↗</span></a>
+      <a class="category-card category-subscriptions" href="#products"><span class="category-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 1l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg></span><span class="category-count">03 / SUBSCRIPTIONS</span><h3>Подписки</h3><p>Доступ к цифровым сервисам</p><span class="card-arrow">↗</span></a>
+      <a class="category-card category-other" href="#products"><span class="category-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span class="category-count">04 / DIGITAL</span><h3>Другие товары</h3><p>Различные цифровые продукты</p><span class="card-arrow">↗</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section benefits-section reveal" id="benefits">
+  <div class="container">
+    <div class="section-heading"><p class="eyebrow">ПОЧЕМУ DIGITAL MARKET</p><h2>Покупать должно быть <span>просто</span></h2></div>
+    <div class="benefit-grid">
+      <article class="benefit"><div class="benefit-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div><h3>Быстро и удобно</h3><p>Понятная структура каталога помогает быстрее находить нужные товары.</p></article>
+      <article class="benefit"><div class="benefit-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></div><h3>Всё в одном месте</h3><p>Разные категории цифровых продуктов собраны на единой площадке.</p></article>
+      <article class="benefit"><div class="benefit-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Внимание к безопасности</h3><p>Важная информация о товаре и продавце доступна до покупки.</p></article>
+      <article class="benefit"><div class="benefit-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg></div><h3>Поддержка пользователей</h3><p>Обратная связь помогает решать вопросы и улучшать сервис.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section products-section reveal" id="products">
+  <div class="container">
+    <div class="section-heading section-heading-row">
+      <div><p class="eyebrow">ПОДБОРКА</p><h2>Популярные <span>товары</span></h2></div>
+      <span class="demo-label">ДЕМОНСТРАЦИОННЫЕ ПРИМЕРЫ</span>
+    </div>
+    <p class="section-description section-description--lead">Конкретные предложения из разных категорий — от игровых ключей до лицензий на ПО.</p>
+    <div class="product-grid">
+      <article class="product-card"><div class="product-visual visual-steam"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg></div><div class="product-info"><span class="product-type">ПОПОЛНЕНИЕ</span><h3>Игровой баланс</h3><p>Цифровой код для аккаунта</p><div class="product-bottom"><strong>от 990 ₽</strong><a href="#contacts">Запросить ↗</a></div></div></article>
+      <article class="product-card"><div class="product-visual visual-game"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="M10.5 12.5 20 3m-3 0 3 3"/></svg></div><div class="product-info"><span class="product-type">ИГРЫ</span><h3>Ключи активации</h3><p>Цифровые версии игр</p><div class="product-bottom"><strong>от 1 290 ₽</strong><a href="#contacts">Запросить ↗</a></div></div></article>
+      <article class="product-card"><div class="product-visual visual-plus"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/></svg></div><div class="product-info"><span class="product-type">ПОДПИСКИ</span><h3>Игровые сервисы</h3><p>Подписки и дополнительные возможности</p><div class="product-bottom"><strong>от 790 ₽</strong><a href="#contacts">Запросить ↗</a></div></div></article>
+      <article class="product-card"><div class="product-visual visual-windows"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div><div class="product-info"><span class="product-type">ЛИЦЕНЗИИ</span><h3>Программное обеспечение</h3><p>Продукты для работы и учёбы</p><div class="product-bottom"><strong>от 2 490 ₽</strong><a href="#contacts">Запросить ↗</a></div></div></article>
+    </div>
+    <p class="disclaimer">Цены и карточки приведены в качестве демонстрационного наполнения учебного проекта.</p>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <div class="container cta-inner"><div><p class="eyebrow">ТВОЙ ЦИФРОВОЙ МИР</p><h2>Найди то, что нужно <span>именно тебе</span></h2><p>Изучай категории и знакомься с возможностями Digital Market.</p></div><a class="button button-primary" href="#catalog">Открыть каталог <span>↗</span></a></div>
+</section>
+</main>
+
+<footer class="footer" id="contacts">
+  <div class="container footer-main">
+    <div class="footer-brand"><a class="brand" href="#home"><span class="brand-mark">D</span><span>Digital <b>Market</b></span></a><p>Твои цифровые товары<br>в одном месте.</p></div>
+    <div class="footer-column"><h3>Навигация</h3><a href="#home">Главная</a><a href="#catalog">Категории</a><a href="#about">О проекте</a><a href="#benefits">Преимущества</a></div>
+    <div class="footer-column"><h3>Информация</h3><a href="mailto:support@digitalmarket.example">Поддержка</a><a href="mailto:support@digitalmarket.example">Обратная связь</a><a class="is-disabled" href="#contacts" aria-disabled="true" tabindex="-1" title="Появится в следующей версии">Условия использования <span class="soon">скоро</span></a></div>
+    <div class="footer-column"><h3>Контакты</h3><a href="mailto:support@digitalmarket.example">support@digitalmarket.example</a><span>Онлайн-проект · Учебная версия</span><div class="socials"><a href="#contacts" aria-label="Telegram">tg</a><a href="#contacts" aria-label="VK">vk</a><a href="#contacts" aria-label="Discord">dc</a></div></div>
+  </div>
+  <div class="container footer-bottom"><span>© 2026 Digital Market. Учебный проект.</span><a href="#home">Наверх ↑</a></div>
+</footer>
+<script>
+  /* Мобильное меню */
+  const menuToggle = document.getElementById('menuToggle');
+  const navigation = document.getElementById('navigation');
+
+  function closeMenu() {
+    navigation.classList.remove('active');
+    menuToggle.setAttribute('aria-expanded', 'false');
+    menuToggle.setAttribute('aria-label', 'Открыть меню');
+    document.body.classList.remove('nav-open');
+  }
+  function openMenu() {
+    navigation.classList.add('active');
+    menuToggle.setAttribute('aria-expanded', 'true');
+    menuToggle.setAttribute('aria-label', 'Закрыть меню');
+    document.body.classList.add('nav-open');
+  }
+  menuToggle.addEventListener('click', () => {
+    navigation.classList.contains('active') ? closeMenu() : openMenu();
+  });
+  navigation.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+  document.addEventListener('click', (e) => {
+    if (navigation.classList.contains('active') && !navigation.contains(e.target) && !menuToggle.contains(e.target)) closeMenu();
+  });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeMenu(); });
+
+  /* Подсветка активного раздела (scroll-spy) */
+  const navLinks = Array.from(navigation.querySelectorAll('a[href^="#"]'));
+  const sections = navLinks
+    .map(link => document.querySelector(link.getAttribute('href')))
+    .filter(Boolean);
+  if ('IntersectionObserver' in window && sections.length) {
+    const spy = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const id = '#' + entry.target.id;
+          navLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === id));
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(section => spy.observe(section));
+  }
+
+  /* Бейдж корзины */
+  const cartBadge = document.querySelector('.cart-badge');
+  if (cartBadge) {
+    const count = Number(cartBadge.dataset.count || 0);
+    if (count > 0) {
+      cartBadge.textContent = count;
+      cartBadge.hidden = false;
+    }
+  }
+
+  /* Плавное появление секций */
+  const revealEls = document.querySelectorAll('.reveal');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduceMotion || !('IntersectionObserver' in window)) {
+    revealEls.forEach(el => el.classList.add('is-visible'));
+  } else {
+    const revealObserver = new IntersectionObserver((entries, obs) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(el => revealObserver.observe(el));
+  }
+</script>
+</body>
+</html>
