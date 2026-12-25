@@ -93,8 +93,20 @@ h1 span { display: block; }
 .category-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 16px; }
 .category-card { position: relative; min-height: 230px; overflow: hidden; padding: 23px; border: 1px solid var(--line); border-radius: var(--radius); background: radial-gradient(circle at 90% 10%,#8846ed35,transparent 42%),var(--panel); transition: transform .25s,border-color .25s; }
 .category-card:hover { transform: translateY(-6px); border-color: #9c68ee88; }
-.category-icon { display: grid; place-items: center; width: 51px; height: 51px; border-radius: 16px; background: #8d4af22b; color: var(--purple-light); margin-bottom: 25px; }
-.category-icon .icon { width: 24px; height: 24px; }
+.category-card .category-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  max-height: 190px;
+  object-fit: contain;
+  margin: 0 auto 18px;
+}
+.category-grid .category-card { min-width: 0; overflow-wrap: anywhere; }
+.category-grid .category-card p { padding-right: 20px; margin-bottom: 0; }
+@media (min-width: 391px) and (max-width: 540px) {
+  .category-grid { grid-template-columns: 1fr; }
+}
 .category-count, .product-type { color: #9c8bb9; font-size: 11px; letter-spacing: 1.2px; font-weight: 800; }
 .category-card h3 { font-size: 18px; margin: 7px 0; }
 .category-card p { color: var(--muted); font-size: 13px; line-height: 1.55; max-width: 210px; }
